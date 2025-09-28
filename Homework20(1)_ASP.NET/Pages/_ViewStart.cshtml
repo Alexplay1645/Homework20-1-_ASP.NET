@@ -1,0 +1,4 @@
+﻿@{
+    var layout = Context.Request.Cookies["Layout"] ?? "Layout1";
+    Layout = $"~/Pages/Shared/{layout}.cshtml";
+}

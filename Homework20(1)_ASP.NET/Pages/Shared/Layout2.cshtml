@@ -1,0 +1,23 @@
+﻿@*
+    Второй шаблон (тёмная тема)
+*@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"] - Layout 2</title>
+    <link rel="stylesheet" href="~/css/layout2.css" />
+</head>
+<body>
+    <header>
+        <h1>Layout 2 (Dark)</h1>
+        <nav>
+            <a asp-page="/Index">Home</a> |
+            <a asp-page="/About">About</a> |
+            <a asp-page-handler="SwitchLayout" asp-route-layout="Layout1">Switch to Layout 1</a>
+        </nav>
+    </header>
+    <div class="content">
+        @RenderBody()
+    </div>
+</body>
+</html>
